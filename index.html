@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio | DESI Dev</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#home" class="nav-brand text-xl">DESI LAIA</a>
+    <div class="hidden md:flex items-center gap-8">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skill</a>
+      <a href="#projeck" class="nav-link">Projeck</a>
+      <a href="#kontak" class="nav-link">Kontak</a>
+    </div>
+    <button id="menu-btn" class="md:hidden text-white" onclick="toggleMenu()">
+      <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+  </div>
+</nav>
+
+<div id="mobile-menu">
+  <a href="#home" class="nav-link" onclick="closeMobileMenu()">Home</a>
+  <a href="#about" class="nav-link" onclick="closeMobileMenu()">About</a>
+  <a href="#skills" class="nav-link" onclick="closeMobileMenu()">Skill</a>
+  <a href="#projeck" class="nav-link" onclick="closeMobileMenu()">Projeck</a>
+  <a href="#kontak" class="nav-link" onclick="closeMobileMenu()">Kontak</a>
+</div>
+
+<!-- HOME -->
+<section id="home">
+  <div class="grid-bg"></div>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="max-w-6xl mx-auto px-6 relative z-10">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <div class="hero-badge"><span class="badge-dot"></span>Available for Work</div>
+        <h1 class="hero-title text-5xl md:text-6xl mb-4">
+          Hi, I'm<br><span class="gradient-text">DESI MARMATHA LAIA</span>
+        </h1>
+        <div class="text-xl mb-6 h-8 flex items-center gap-2">
+          <span class="text-gray-400">Saya seorang</span>
+          <span class="typewriter text-lg" id="typewriter"></span>
+        </div>
+        <p class="text-gray-400 text-base leading-relaxed mb-8 max-w-md">
+          Seorang developer muda yang passionate dalam membangun aplikasi web modren.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#kontak" class="btn-outline">Hubungi Saya →</a>
+        </div>
+        <div class="flex gap-4 mt-8">
+          <a href="#" class="w-10 h-10 border border-gray-700 rounded-lg flex items-center justify-center text-gray-400 hover:border-blue-400 hover:text-blue-400 transition-all">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+          <a href="#" class="w-10 h-10 border border-gray-700 rounded-lg flex items-center justify-center text-gray-400 hover:border-blue-400 hover:text-blue-400 transition-all">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" class="w-10 h-10 border border-gray-700 rounded-lg flex items-center justify-center text-gray-400 hover:border-blue-400 hover:text-blue-400 transition-all">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- ANIMASI MOBIL -->
+      <div class="relative">
+        <div class="car-journey">
+          <div class="road-scene">
+            <div class="stars"></div>
+            <div class="buildings">
+              <div class="building" style="width:25px;height:50px"></div>
+              <div class="building" style="width:18px;height:35px"></div>
+              <div class="building" style="width:30px;height:65px"></div>
+              <div class="building" style="width:20px;height:45px"></div>
+              <div class="building" style="width:14px;height:28px"></div>
+              <div class="building" style="width:35px;height:70px"></div>
+              <div class="building" style="width:22px;height:40px"></div>
+              <div class="building" style="width:18px;height:55px"></div>
+              <div class="building" style="width:25px;height:50px"></div>
+              <div class="building" style="width:18px;height:35px"></div>
+              <div class="building" style="width:30px;height:65px"></div>
+              <div class="building" style="width:20px;height:45px"></div>
+              <div class="building" style="width:14px;height:28px"></div>
+              <div class="building" style="width:35px;height:70px"></div>
+              <div class="building" style="width:22px;height:40px"></div>
+              <div class="building" style="width:18px;height:55px"></div>
+            </div>
+            <div class="ground"></div>
+            <div class="road">
+              <div class="road-line"></div>
+              <div class="road-line"></div>
+              <div class="road-line"></div>
+            </div>
+            <div class="car-wrapper" id="car-display">
+              <!-- SD -->
+              <div class="car-sd" id="car-sd">
+                <div class="roof"></div><div class="window"></div>
+                <div class="body"><div class="headlight"></div><div class="wheel wheel-f"></div><div class="wheel wheel-r"></div></div>
+              </div>
+              <!-- SMP -->
+              <div class="car-smp" id="car-smp" style="display:none">
+                <div class="roof"></div><div class="window"></div>
+                <div class="body"><div class="exhaust"></div><div class="headlight"></div><div class="wheel wheel-f"></div><div class="wheel wheel-r"></div></div>
+              </div>
+              <!-- SMK -->
+              <div class="car-smk" id="car-smk" style="display:none">
+                <div class="roof"></div><div class="window"></div>
+                <div class="body"><div class="spoiler"></div><div class="stripe"></div><div class="headlight"></div><div class="wheel wheel-f"></div><div class="wheel wheel-r"></div></div>
+              </div>
+              <!-- KULIAH -->
+              <div class="car-kuliah" id="car-kuliah" style="display:none">
+                <div class="roof"></div><div class="window"></div>
+                <div class="body"><div class="spoiler"></div><div class="stripe"></div><div class="exhaust"></div><div class="headlight"></div><div class="wheel wheel-f"></div><div class="wheel wheel-r"></div></div>
+              </div>
+            </div>
+            <div style="position:absolute;top:12px;left:16px;font-family:'Orbitron',monospace;font-size:0.6rem;color:rgba(0,212,255,0.7);letter-spacing:2px;" id="stage-label">⚡ SD — AWAL PERJALANAN</div>
+          </div>
+          <div class="journey-tabs">
+            <button class="journey-tab active" onclick="switchCar('sd',this)">🏫 SD<span class="year-label">2013–2019</span></button>
+            <button class="journey-tab" onclick="switchCar('smp',this)">📚 SMP<span class="year-label">2019–2022</span></button>
+            <button class="journey-tab" onclick="switchCar('smk',this)">💻 SMK<span class="year-label">2022–2025</span></button>
+            <button class="journey-tab" onclick="switchCar('kuliah',this)">🎓 Kuliah<span class="year-label">2025–Kini</span></button>
+          </div>
+          <div class="journey-info visible" id="info-sd">
+            <p style="font-family:'Orbitron',monospace;font-size:0.65rem;color:var(--blue);letter-spacing:2px;margin-bottom:8px;">🚗 SD 0015, LANGKAN</p>
+            
+          </div>
+          <div class="journey-info" id="info-smp">
+            <p style="font-family:'Orbitron',monospace;font-size:0.65rem;color:#4ADE80;letter-spacing:2px;margin-bottom:8px;">🚘 SMP NEGERI 3 UKUI, SP5</p>
+
+          </div>
+          <div class="journey-info" id="info-smk">
+            <p style="font-family:'Orbitron',monospace;font-size:0.65rem;color:#818CF8;letter-spacing:2px;margin-bottom:8px;">🏎️ SMK YAPIM 1 MEDAN</p>
+          
+          </div>
+          <div class="journey-info" id="info-kuliah">
+            <p style="font-family:'Orbitron',monospace;font-size:0.65rem;color:var(--blue);letter-spacing:2px;margin-bottom:8px;">⚡ KULIAH ST BHINNEKA</p>
+  
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <p class="section-label">Tentang Saya</p>
+      <h2 class="section-title">Who Am I<span class="gradient-text">?</span></h2>
+      <div class="divider mx-auto"></div>
+    </div>
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+      <div class="about-card reveal">
+        <div class="flex items-center gap-4 mb-6">
+          <div style="width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--purple));display:flex;align-items:center;justify-content:center;font-size:2rem;flex-shrink:0;">👨‍💻</div>
+          <div>
+            <h3 style="font-family:'Orbitron',monospace;font-weight:700;font-size:1.1rem;">DESI MARMATHA LAIA</h3>
+            <p style="color:var(--blue);font-size:0.8rem;font-family:'Orbitron',monospace;letter-spacing:1px;">Full Stack Developer</p>
+          </div>
+        </div>
+        <p class="text-gray-400 leading-relaxed mb-4">Saya adalah seorang Full Stack Developer yang passionate dengan dunia teknologi.</p>
+        <p class="text-gray-400 leading-relaxed mb-6">Saya percaya bahwa kode yang baik bukan hanya tentang fungsi, tapi juga tentang keindahan, performa, dan pengalaman pengguna. Setiap proyek adalah kesempatan untuk belajar dan berkembang.</p>
+      </div>
+      <div class="reveal" style="transition-delay:0.2s;">
+        <div class="grid grid-cols-2 gap-4 mb-6">
+          <div class="stat-box"><div class="stat-number">5+</div><div class="stat-label">Proyek Selesai</div></div>
+          <div class="stat-box"><div class="stat-number">2+</div><div class="stat-label">Tahun Coding</div></div>
+          <div class="stat-box"><div class="stat-number">4+</div><div class="stat-label">Teknologi</div></div>
+          <div class="stat-box"><div class="stat-number">3</div><div class="stat-label">sertifikat</div></div>
+        </div>
+        <div style="background:var(--card);border:1px solid rgba(0,212,255,0.1);border-radius:16px;padding:28px;">
+          <p style="font-family:'Orbitron',monospace;font-size:0.65rem;letter-spacing:2px;color:var(--blue);margin-bottom:20px;">TIMELINE PERJALANAN</p>
+          <div style="position:relative;padding-left:24px;border-left:2px solid rgba(0,212,255,0.2);">
+            <div style="margin-bottom:20px;position:relative;"><div style="position:absolute;left:-29px;top:3px;width:12px;height:12px;background:var(--blue);border-radius:50%;box-shadow:0 0 8px var(--blue);"></div><p style="font-family:'Orbitron',monospace;font-size:0.7rem;color:var(--blue);">2013 — 2019</p><p style="font-size:0.85rem;margin-top:4px;">SD masih dalam pelajar</p></div>
+            <div style="margin-bottom:20px;position:relative;"><div style="position:absolute;left:-29px;top:3px;width:12px;height:12px;background:#818CF8;border-radius:50%;box-shadow:0 0 8px #818CF8;"></div><p style="font-family:'Orbitron',monospace;font-size:0.7rem;color:#818CF8;">2019 — 2022</p><p style="font-size:0.85rem;margin-top:4px;">SMP masih dalam perlajar </p></div>
+            <div style="margin-bottom:20px;position:relative;"><div style="position:absolute;left:-29px;top:3px;width:12px;height:12px;background:#4ADE80;border-radius:50%;box-shadow:0 0 8px #4ADE80;"></div><p style="font-family:'Orbitron',monospace;font-size:0.7rem;color:#4ADE80;">2022 — 2025</p><p style="font-size:0.85rem;margin-top:4px;">SMK jurusan (TKJ) lebih mendalam jaringan</p></div>
+            <div style="position:relative;"><div style="position:absolute;left:-29px;top:3px;width:12px;height:12px;background:#FB923C;border-radius:50%;box-shadow:0 0 8px #FB923C;"></div><p style="font-family:'Orbitron',monospace;font-size:0.7rem;color:#FB923C;">2025</p><p style="font-size:0.85rem;margin-top:4px;">KULIAH prodi(informatika) ingin mengenal teknologi  </p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <p class="section-label">Kemampuan</p>
+      <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      <div class="divider mx-auto"></div>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="skill-card reveal" style="transition-delay:0.1s">
+        <div class="skill-icon" style="background:rgba(240,219,79,0.15);">⚡</div>
+        <h3 style="font-family:'Orbitron',monospace;font-size:0.85rem;font-weight:700;margin-bottom:6px;">JavaScript</h3>
+        <p style="color:var(--muted);font-size:0.8rem;margin-bottom:12px;">ES6+, Async/Await, DOM Manipulation</p>
+        <div class="flex justify-between text-xs text-gray-400 mb-2"><span>Proficiency</span><span style="color:var(--blue);">30%</span></div>
+        <div class="progress-bar"><div class="progress-fill" data-width="30%" style="width:0%"></div></div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.15s">
+        <div class="skill-icon" style="background:rgba(97,218,251,0.15);">⚛️</div>
+        <h3 style="font-family:'Orbitron',monospace;font-size:0.85rem;font-weight:700;margin-bottom:6px;">React.js</h3>
+        <p style="color:var(--muted);font-size:0.8rem;margin-bottom:12px;">Hooks, Redux, Context API, Next.js</p>
+        <div class="flex justify-between text-xs text-gray-400 mb-2"><span>Proficiency</span><span style="color:var(--blue);">25%</span></div>
+        <div class="progress-bar"><div class="progress-fill" data-width="25%" style="width:0%"></div></div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.2s">
+        <div class="skill-icon" style="background:rgba(104,160,99,0.15);">🟢</div>
+        <h3 style="font-family:'Orbitron',monospace;font-size:0.85rem;font-weight:700;margin-bottom:6px;">Node.js</h3>
+        <p style="color:var(--muted);font-size:0.8rem;margin-bottom:12px;">Express.js, REST API, JWT Auth</p>
+        <div class="flex justify-between text-xs text-gray-400 mb-2"><span>Proficiency</span><span style="color:var(--blue);">40%</span></div>
+        <div class="progress-bar"><div class="progress-fill" data-width="40%" style="width:0%"></div></div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.25s">
+        <div class="skill-icon" style="background:rgba(119,123,179,0.15);">🐘</div>
+        <h3 style="font-family:'Orbitron',monospace;font-size:0.85rem;font-weight:700;margin-bottom:6px;">PHP & Laravel</h3>
+        <p style="color:var(--muted);font-size:0.8rem;margin-bottom:12px;">MVC Pattern, Eloquent ORM, Blade</p>
+        <div class="flex justify-between text-xs text-gray-400 mb-2"><span>Proficiency</span><span style="color:var(--blue);">30%</span></div>
+        <div class="progress-bar"><div class="progress-fill" data-width="30%" style="width:0%"></div></div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.3s">
+        <div class="skill-icon" style="background:rgba(0,117,143,0.15);">🛢️</div>
+        <h3 style="font-family:'Orbitron',monospace;font-size:0.85rem;font-weight:700;margin-bottom:6px;">Database</h3>
+        <p style="color:var(--muted);font-size:0.8rem;margin-bottom:12px;">MySQL, PostgreSQL, MongoDB, Redis</p>
+        <div class="flex justify-between text-xs text-gray-400 mb-2"><span>Proficiency</span><span style="color:var(--blue);">78%</span></div>
+        <div class="progress-bar"><div class="progress-fill" data-width="78%" style="width:0%"></div></div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.35s">
+        <div class="skill-icon" style="background:rgba(38,160,218,0.15);">🐳</div>
+        <h3 style="font-family:'Orbitron',monospace;font-size:0.85rem;font-weight:700;margin-bottom:6px;">DevOps & Tools</h3>
+        <p style="color:var(--muted);font-size:0.8rem;margin-bottom:12px;">Docker, Git, Linux, Nginx, CI/CD</p>
+        <div class="flex justify-between text-xs text-gray-400 mb-2"><span>Proficiency</span><span style="color:var(--blue);">20%</span></div>
+        <div class="progress-bar"><div class="progress-fill" data-width="20%" style="width:0%"></div></div>
+      </div>
+    </div>
+    <div class="mt-12 text-center reveal">
+      <p style="font-family:'Orbitron',monospace;font-size:0.65rem;letter-spacing:3px;color:var(--muted);margin-bottom:16px;">TEKNOLOGI LAINNYA</p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <span class="project-tag">HTML5</span><span class="project-tag">CSS3</span>
+        <span class="project-tag">Tailwind</span><span class="project-tag">Bootstrap</span>
+        <span class="project-tag">TypeScript</span><span class="project-tag">Python</span>
+        <span class="project-tag">Firebase</span><span class="project-tag">Figma</span>
+        <span class="project-tag">GraphQL</span><span class="project-tag">REST API</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- KONTAK -->
+<section id="kontak">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <p class="section-label">Hubungi Saya</p>
+      <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+      <div class="divider mx-auto"></div>
+      <p class="text-gray-400 max-w-md mx-auto">Punya proyek menarik atau ingin berkolaborasi? Saya selalu terbuka untuk peluang baru!</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="md:col-span-1 flex flex-col gap-5">
+        <div class="contact-card reveal">
+          <div class="contact-icon" style="background:rgba(0,212,255,0.1);">📧</div>
+          <p style="font-family:'Orbitron',monospace;font-size:0.7rem;color:var(--blue);letter-spacing:1px;margin-bottom:6px;">EMAIL</p>
+          <p class="text-gray-400 text-sm">desimarmatha@gmil.com</p>
+        </div>
+        <div class="contact-card reveal" style="transition-delay:0.1s">
+          <div class="contact-icon" style="background:rgba(74,222,128,0.1);">📱</div>
+          <p style="font-family:'Orbitron',monospace;font-size:0.7rem;color:#4ADE80;letter-spacing:1px;margin-bottom:6px;">WHATSAPP</p>
+          <p class="text-gray-400 text-sm">6281263360412</p>
+        </div>
+        <div class="contact-card reveal" style="transition-delay:0.2s">
+          <div class="contact-icon" style="background:rgba(123,47,255,0.1);">📍</div>
+          <p style="font-family:'Orbitron',monospace;font-size:0.7rem;color:#A78BFA;letter-spacing:1px;margin-bottom:6px;">LOKASI</p>
+          <p class="text-gray-400 text-sm">Medan, Sumatera Utara</p>
+        </div>
+      </div>
+      <div class="md:col-span-2 reveal" style="transition-delay:0.15s">
+        <div style="background:var(--card);border:1px solid rgba(0,212,255,0.1);border-radius:20px;padding:36px;position:relative;overflow:hidden;">
+          <div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--purple));"></div>
+          <h3 style="font-family:'Orbitron',monospace;font-size:0.9rem;font-weight:700;margin-bottom:24px;">Kirim Pesan</h3>
+          <div class="grid md:grid-cols-2 gap-4 mb-4">
+            <div><label style="display:block;font-size:0.75rem;color:var(--muted);margin-bottom:8px;font-family:'Orbitron',monospace;letter-spacing:1px;">NAMA</label><input type="text" class="input-field" placeholder="Nama kamu..."/></div>
+            <div><label style="display:block;font-size:0.75rem;color:var(--muted);margin-bottom:8px;font-family:'Orbitron',monospace;letter-spacing:1px;">EMAIL</label><input type="email" class="input-field" placeholder="email@contoh.com"/></div>
+          </div>
+          <div class="mb-4"><label style="display:block;font-size:0.75rem;color:var(--muted);margin-bottom:8px;font-family:'Orbitron',monospace;letter-spacing:1px;">SUBJEK</label><input type="text" class="input-field" placeholder="Topik pesan..."/></div>
+          <div class="mb-6"><label style="display:block;font-size:0.75rem;color:var(--muted);margin-bottom:8px;font-family:'Orbitron',monospace;letter-spacing:1px;">PESAN</label><textarea class="input-field" placeholder="Ceritakan proyekmu..."></textarea></div>
+          <button class="btn-primary w-full justify-center" onclick="sendMsg()">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            Kirim Pesan
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="nav-brand text-2xl mb-4">DESI.DEV</div>
+    <p class="text-gray-500 text-sm mb-6">Dibangun dengan 💙 menggunakan HTML, CSS, JavaScript & Tailwind</p>
+    <div class="flex justify-center gap-6 mb-6">
+      <a href="#home" class="text-gray-500 hover:text-blue-400 transition-colors" style="font-family:'Orbitron',monospace;font-size:0.65rem;letter-spacing:1px;">HOME</a>
+      <a href="#about" class="text-gray-500 hover:text-blue-400 transition-colors" style="font-family:'Orbitron',monospace;font-size:0.65rem;letter-spacing:1px;">ABOUT</a>
+      <a href="#skills" class="text-gray-500 hover:text-blue-400 transition-colors" style="font-family:'Orbitron',monospace;font-size:0.65rem;letter-spacing:1px;">SKILL</a>
+      <a href="#projeck" class="text-gray-500 hover:text-blue-400 transition-colors" style="font-family:'Orbitron',monospace;font-size:0.65rem;letter-spacing:1px;">PROJECK</a>
+      <a href="#kontak" class="text-gray-500 hover:text-blue-400 transition-colors" style="font-family:'Orbitron',monospace;font-size:0.65rem;letter-spacing:1px;">KONTAK</a>
+    </div>
+    <p style="color:rgba(255,255,255,0.15);font-size:0.75rem;font-family:'Orbitron',monospace;letter-spacing:2px;">© 2026 DESI MARMATHA LAIA — ALL RIGHTS RESERVED</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
