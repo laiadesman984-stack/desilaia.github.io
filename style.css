@@ -351,12 +351,7 @@
     .progress-bar { height: 6px; background: rgba(255,255,255,0.08); border-radius: 3px; overflow: hidden; margin-top: 8px; }
     .progress-fill { height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--blue), var(--purple)); transition: width 1.5s ease; box-shadow: 0 0 8px rgba(0,212,255,0.4); }
 
-    /* PROJECTS */
-    #projeck { background: linear-gradient(180deg, var(--navy) 0%, rgba(17,24,39,0.5) 100%); }
-    .project-card { background: var(--card); border: 1px solid rgba(0,212,255,0.08); border-radius: 20px; overflow: hidden; transition: all 0.4s; }
-    .project-card:hover { transform: translateY(-8px); border-color: rgba(0,212,255,0.3); box-shadow: 0 20px 60px rgba(0,212,255,0.1); }
-    .project-thumb { height: 180px; position: relative; overflow: hidden; }
-    .project-tag { display: inline-block; padding: 3px 10px; background: rgba(0,212,255,0.1); border: 1px solid rgba(0,212,255,0.2); border-radius: 100px; font-size: 0.65rem; color: var(--blue); font-family: 'Orbitron', monospace; letter-spacing: 1px; margin-right: 6px; }
+  
 
     /* CONTACT */
     #kontak { background: var(--navy); }
